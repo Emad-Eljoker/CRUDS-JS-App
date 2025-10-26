@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>CRUDS System</title>
+    <link rel="icon" href="data:image/png;base64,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">
+
+
+</head>
+
+<body>
+    <!-- Container-->
+    <div class="crud">
+        <div class="head">
+            <h2>cruds</h1>
+                <P>Product Managment system</P>
+        </div>
+        <div class="input">
+            <input type="text" id="title" placeholder="title">
+            <div class="price">
+                <input  onkeyup="getTotal()" type="number" id="price" placeholder="price">
+                <input onkeyup="getTotal()" type="number" id="taxes" placeholder="taxes">
+                <input onkeyup="getTotal()" type="number" id="ads" placeholder="ads">
+                <input onkeyup="getTotal()" type="number" id="discount" placeholder="discount">
+                <small onkeyup="getTotal()" id="total">0</small>
+            </div>
+            <input onkeyup="getTotal()" type="number" id="count" placeholder="count">
+            <input onkeyup="getTotal()" id="category" type="text" placeholder="category">
+            <button  id="submit">create</button>
+        </div>
+
+        <div class="output">
+            <div class="searchbock">
+                <input onkeyup="searchData(this.value)" type="text" id="search" placeholder="search">
+                <div class="btnSearch">
+                  
+                        <button onclick="searchMode(this.id)" id="searchTitle">search by Title</button>
+                        <button onclick="searchMode(this.id)"id="searchCategory">search by category</button>
+
+                </div>
+              <div id="deleteAll"></div>
+            </div>
+
+            <table>
+                <tr>
+                    <th>id</th>
+                    <th>title</th>
+                    <th>price</th>
+                    <th>taxes</th>
+                    <th>discount</th>
+                    <th>total</th>
+                    <th>cantegory</th>
+                     <th>update</th>
+                    <th>delete</th>
+                   
+                    
+                </tr>
+                <tbody id="tbody">
+                    <!-- <tr>
+                        <th>1</th>
+                        <td>sumsong</td>
+                        <td>2000</td>
+                        <td>100</td>
+                        <td>60</td>
+                        <th>2110</th>
+                        <td>phone</td>
+                        <td><button id="update">update</button></td>
+                        <td><button id="delete">delete</button></td>
+
+                    </tr> -->
+           
+        
+                </tbody>
+            </table>
+
+        </div>
+        <!-- end container-->
+    </div>
+<script src="main.js"></script>
+</body>
+
+</html>

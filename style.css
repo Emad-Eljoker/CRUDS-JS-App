@@ -1,0 +1,91 @@
+/* 1- Rest all to defult*/
+
+*{
+    margin: 0;
+    padding: 0;
+}
+/*2- set basic color */
+body{
+
+    background-color:#222 ;
+    color: #fff;
+    font-family:system-ui ;
+}
+ /*3- set container*/
+ .crud{
+    width: 80%;
+    margin: auto;
+ }
+
+/*set head*/
+.head{
+    text-align: center;
+    text-transform: uppercase;
+    margin: 10px 0;
+}
+
+/*set input */
+input{
+ width: 100%;
+ height: 30px;
+  border: none;
+    outline: none;
+  margin:4px 0 ;  
+  background-color: #111;
+  padding: 4px;
+  border-radius: 5px;
+  color: #ffff
+}
+
+input:focus{
+    transform: scale(1.1);
+    background-color: #000;
+}
+.price input{
+    width: 20%;
+}
+#total{
+    background-color:#82150d ;
+    margin-left:10px;
+}
+#total::before{
+    content: "Total: ";
+}
+button{
+    width: 100%;
+    padding: 5px;
+    border-radius: 20px;
+    border: none;
+    background-color: #400a3a;
+    color: #fff;
+    transition: 0.5s;
+    
+}
+button:hover{
+     background-color: #ce0ab781;
+     letter-spacing: 1px;
+}
+/*output*/
+.btnSearch{
+    display: flex;
+justify-content: space-between;
+}
+.btnSearch button{
+    width: 45%;
+}
+/*table*/
+table{
+    width: 100%;
+    text-align: center;
+    margin: 10px 0px;
+
+}
+table th{
+        text-transform: uppercase;
+}
+th,td{
+    padding: 5px;
+}
+#deleteAll{
+    margin: 20px 0px;
+}
